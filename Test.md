@@ -18,6 +18,8 @@
   * Express.js: `req.body`, `body-parser`, `Content-Type`
 
 # Security
+### Cookie
+
 ### XSS
 * Scenario
 
@@ -68,7 +70,7 @@ class SearchDTO {
 ```javascript
 /* Axios */
 const params = { username, password }
-axios.get('endpoint', params).then(...)  // GET  + Query
+axios.get('endpoint', params).then(...)  // GET  + Query (with sencitive data, cachcing)
 axios.post('endpoint', params).then(...) // POST + Body (application/json)
 
 const searchParams = new URLSearchParams(params)
@@ -108,3 +110,15 @@ axios.post('endpoint', null, { params }).then(...) // POST + Query (without Body
 > A user agent SHOULD NOT send a Content-Length header field when the request message does not contain a payload body and the method semantics do not anticipate such a body.
 > 
 > \- _"3.3.2. Content-Length", https://tools.ietf.org/html/rfc7230#section-3.3.2_
+
+>
+> \- _"POST with empty body", https://lists.w3.org/Archives/Public/ietf-http-wg/2010JulSep/0272.html#start_
+
+### CSRF
+* OWASP Top 10 (2013), https://owasp.org/www-pdf-archive//OWASP_Top_10_-_2013_Final_-_Korean.pdf
+* OWASP Top 10 (2017), https://owasp.org/www-pdf-archive//OWASP_Top_10-2017-ko.pdf
+
+### Query String (Node and Javascript)
+* qs, https://www.npmjs.com/package/qs#parsing-arrays
+* querystring, https://nodejs.org/api/querystring.html#querystring_querystring_stringify_obj_sep_eq_options
+* "Express / Application Settings - query parser", https://expressjs.com/ko/api.html#app.set

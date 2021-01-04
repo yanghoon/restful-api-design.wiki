@@ -47,7 +47,7 @@ axios.get('endpoint', params).then(...)  // GET  + Query
 axios.post('endpoint', params).then(...) // POST + Body (application/json)
 
 const searchParams = new URLSearchParams(params)
-axios.get('endpoint', { data: params }).then(...)  // GET  + Body (ignored by XMLHttpRequest)
+axios.get('endpoint', { data: params }).then(...)  // GET  + Body (ignored by XMLHttpRequest.send)
 axios.post('endpoint', searchParams).then(...)     // POST + Body (application/ x-www-form-urlencoded)
 axios.post('endpoint?' + searchParams).then(...)   // POST + Query + without Body
 axios.post('endpoint', null, { params }).then(...) // POST + Query + without Body

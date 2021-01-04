@@ -52,10 +52,11 @@ axios.post('endpoint', searchParams).then(...)     // POST + Body (application/x
 axios.post('endpoint?' + searchParams).then(...)   // POST + Query (without Body)
 axios.post('endpoint', null, { params }).then(...) // POST + Query (without Body)
 
+// https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/send
+// https://github.com/axios/axios#request-config
 // https://github.com/axios/axios/blob/master/lib/adapters/xhr.js#L120
 // https://github.com/axios/axios/blob/master/lib/helpers/buildURL.js#L34
 // https://github.com/axios/axios/blob/master/lib/defaults.js#L50
-// https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/send
 ```
 
 

@@ -31,7 +31,8 @@
 ### TLS
 
 # Practices
-with **Ajax**
+assume environments with **Ajax**.\
+See also [API Design Guide](https://cloud.google.com/apis/design/standard_fields).
 
 | Method | Query | Body | Usecase | Note |
 | - | :-: | :-: | - | - |

@@ -84,4 +84,27 @@ axios.post('endpoint', null, { params }).then(...) // POST + Query (without Body
 // https://github.com/axios/axios/blob/master/lib/defaults.js#L50
 ```
 
+# References
+### Request Methods
+> <pre>
+>   +---------+-------------------------------------------------+-------+
+>   | Method  | Description                                     | Sec.  |
+>   +---------+-------------------------------------------------+-------+
+>   | GET     | Transfer a current representation of the target | 4.3.1 |
+>   |         | resource.                                       |       |
+>   | HEAD    | Same as GET, but only transfer the status line  | 4.3.2 |
+>   |         | and header section.                             |       |
+>   | POST    | Perform resource-specific processing on the     | 4.3.3 |
+>   |         | request payload.                                |       |
+>   | PUT     | Replace all current representations of the      | 4.3.4 |
+>   |         | target resource with the request payload.       |       |
+>   | DELETE  | Remove all current representations of the       | 4.3.5 |
+>   |         | target resource.                                |       |
+> </pre>
+> \- _"4.1. Overview", https://tools.ietf.org/html/rfc7231#section-4.1_
 
+### Content-Length
+> For example, a Content-Length header field is normally sent in a POST request even when the value is 0 (indicating an empty payload body).
+> A user agent SHOULD NOT send a Content-Length header field when the request message does not contain a payload body and the method semantics do not anticipate such a body.
+> 
+> \- _"3.3.2. Content-Length", https://tools.ietf.org/html/rfc7230#section-3.3.2_

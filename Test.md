@@ -38,5 +38,24 @@ with **Ajax**
 | PUT | | | | |
 | DELETE | | | | |
 
+# (TODO)
+### Query String
+```javascript
+/* Axios */
+const params = { username, password }
+axios.get('endpoint', params).then(...)  // GET  + Query
+axios.post('endpoint', params).then(...) // POST + Body (application/json)
+
+const searchParams = new URLSearchParams(params)
+axios.get('endpoint', { data: params }).then(...)  // GET  + Body (ignored by XMLHttpRequest)
+axios.post('endpoint', searchParams).then(...)     // POST + Body (application/x-form-urlencoded)
+axios.post('endpoint?' + searchParams).then(...)   // POST + Query + without Body
+axios.post('endpoint', null, { params }).then(...) // POST + Query + without Body
+
+// https://github.com/axios/axios/blob/master/lib/adapters/xhr.js#L120
+// https://github.com/axios/axios/blob/master/lib/helpers/buildURL.js#L34
+// https://github.com/axios/axios/blob/master/lib/defaults.js#L50
+// https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/send
+```
 
 

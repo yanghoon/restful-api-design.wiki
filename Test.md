@@ -15,7 +15,7 @@
 * Method Semantics
 * `Content-Length: 0`
   * Spring & WAS : `@RequestBody SearchDTO`
-  * Express.js : `req.body`, `body-parser`, `Content-Type`)
+  * Express.js : `req.body`, `body-parser`, `Content-Type`
 
 # Security
 ### XSS

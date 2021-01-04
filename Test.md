@@ -40,6 +40,31 @@ with **Ajax**
 
 # (TODO)
 ### Query String
+#### Complex Structure
+```javascript
+/* Parameter List */
+search.xxx.yyy=1
+search.xxx.yyy=2
+search.zzz=3
+```
+```javascript
+/* qs */
+// qs.config()...
+```
+```java
+/* BeanWrapper */
+@Data
+class SearchDTO {
+  Xxx xxx;
+  int zzz;
+
+  class Xxx {
+    int[] yyy;
+  }
+}
+```
+
+#### Client Library (User-Agent)
 ```javascript
 /* Axios */
 const params = { username, password }

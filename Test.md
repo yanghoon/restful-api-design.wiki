@@ -24,9 +24,9 @@
 
 # Practices
 | Method | Query | Body | Usecase | Note |
-| - | - | - | - | - |
-| GET | O | - | Search, Minimized Response| |
-| POST | - | O | Create Resource, Call Function | |
+| - | :-: | :-: | - | - |
+| GET | Used | ~~not Used~~ | Search, Minimized Response| |
+| POST | ~~not Used~~ | Used | Create Resource, Call Function | |
 | PUT | | | | |
 | DELETE | | | | |
 

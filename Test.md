@@ -114,6 +114,10 @@ axios.post('endpoint', null, { params }).then(...) // POST + Query (without Body
 >
 > \- _"POST with empty body", https://lists.w3.org/Archives/Public/ietf-http-wg/2010JulSep/0272.html#start_
 
+### Cookie
+>
+> \- _"", https://developer.mozilla.org/ko/docs/Web/HTTP/Cookies#%EB%B3%B4%EC%95%88_
+
 ### CSRF
 * OWASP Top 10 (2013), https://owasp.org/www-pdf-archive//OWASP_Top_10_-_2013_Final_-_Korean.pdf
 * OWASP Top 10 (2017), https://owasp.org/www-pdf-archive//OWASP_Top_10-2017-ko.pdf
@@ -121,4 +125,10 @@ axios.post('endpoint', null, { params }).then(...) // POST + Query (without Body
 ### Query String (Node and Javascript)
 * qs, https://www.npmjs.com/package/qs#parsing-arrays
 * querystring, https://nodejs.org/api/querystring.html#querystring_querystring_stringify_obj_sep_eq_options
-* "Express / Application Settings - query parser", https://expressjs.com/ko/api.html#app.set
+* "Express / Application Settings - query parser", http://expressjs.com/en/api.html#app.settings.table
+* "Express / Middleware - body parser", http://expressjs.com/en/resources/middleware/body-parser.html#examples
+
+### Query String (Security)
+* "9. Which method is more secure and should be used to deal with sensitive data?",\
+https://medium.com/javascript-in-plain-english/get-vs-post-are-you-confident-about-the-differences-189562fac0a7#c629
+

@@ -20,6 +20,7 @@
 # Security
 ### XSS
 ### CSRF
+### TLS
 
 # Practices
 | Method | Query | Body | Usecase | Note |
